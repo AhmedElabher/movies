@@ -1,0 +1,56 @@
+.Landing {
+  height: 100vh;
+  background-image: url(../Images/cover.jpg);
+  background-position: center;
+  background-size: cover;
+  position: relative;
+}
+.landing-title {
+  position: absolute;
+  top: 50%;
+  left: 25%;
+  transform: translate(-50%, -50%);
+  font-size: 50px;
+  font-weight: bold;
+  color: #eee;
+  background-color: rgba(255, 5, 5, 0.5);
+  padding: 10%;
+}
+.Landing h3 {
+  font-size: 30px;
+  font-weight: bold;
+}
+.Landing .button {
+  font-size: 30px;
+  transition: 0.3s;
+  margin: 10px;
+}
+.Landing .button:hover {
+  font-weight: bold;
+}
+.Landing .over-lay {
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgb(0 0 0 / 50%);
+}
+@media (max-width: 400px) {
+  .Landing h3,
+  .Landing .button {
+    font-size: 12px;
+  }
+  .landing-title {
+    left: 28%;
+  }
+}
+@media (min-width: 401px) and (max-width: 690px) {
+  .Landing h3,
+  .Landing .button {
+    font-size: 16px;
+  }
+  .landing-title {
+    left: 28%;
+  }
+}

@@ -1,0 +1,22 @@
+:root {
+  --body_background: #101010;
+  --body_color: #fff;
+  --healing_color: #101010;
+}
+[data-theme="light"] {
+  --body_background: #fff;
+  --body_color: #000;
+  --healing_color: #000;
+  transition: all 0.3s ease-in-out;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: var(--body_background);
+  color: var(--body_color);
+}

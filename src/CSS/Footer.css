@@ -1,0 +1,9 @@
+.Footer {
+  background-color: #000b17;
+  text-align: center;
+  padding: 10px;
+  color: white;
+}
+.Footer span {
+  font-weight: bold;
+}
