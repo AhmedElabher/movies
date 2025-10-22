@@ -71,7 +71,7 @@ header nav {
   justify-content: flex-end;
 }
 header nav .toggle-menu {
-  color: white;
+  color: #9ca3af;
   font-size: 30px;
   cursor: pointer;
 }
@@ -103,7 +103,7 @@ header nav ul {
 }
 header nav ul li a {
   display: block;
-  color: white;
+  color: #9ca3af;
   text-decoration: none;
   font-size: 17px;
   transition: 0.3s;
