@@ -21,7 +21,6 @@
   filter: brightness(60%);
 }
 
-/* النص فوق الصورة */
 .Card .text {
   position: absolute;
   bottom: 15%;
@@ -35,7 +34,7 @@
   align-items: center;
   opacity: 0;
   transform: translateY(20px);
-  transition: all 0.5s ease; /* هنا السر في السلاسة */
+  transition: all 0.5s ease;
 }
 
 .Card:hover .text {
